@@ -309,7 +309,7 @@ void MainWindow::setConnection()
 {
     ui->pushButton_connection->setEnabled(false);
     ui->pushButton_breakConnection->setEnabled(true);
-    communicationAgent1 = new Pult::PC_Protocol(QHostAddress("192.168.1.10"), 13053,
+    communicationAgent1 = new Pult::PC_Protocol(QHostAddress("192.168.1.111"), 13053,
                                                 QHostAddress("192.168.1.11"), 13052, 10, 0);
     communicationAgent2 = new Pult::PC_Protocol(QHostAddress("192.168.1.102"), 13053,
                                                 QHostAddress("192.168.1.3"), 13052, 10, 1);
